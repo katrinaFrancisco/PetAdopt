@@ -1,0 +1,159 @@
+.what-we-offer {
+  font-family: Arial, sans-serif;
+  background-color: #f5f1e9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  margin: 0;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.what-we-offer-content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.headerr {
+  color: #4a4033;
+  font-size: 3.5rem;
+  margin-bottom: 0px;
+  font-weight: 700;
+}
+
+.slogan {
+  color: #4a4033;
+  font-size: 1em;
+  margin-bottom: 0px;
+  font-style: italic;
+}
+
+.services-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1000px;
+  position: relative;
+  margin-top: 100px;
+}
+
+.service-column-left,
+.service-column-right {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  flex: 1;
+  max-width: 250px;
+}
+
+.service-column-left {
+  align-items: center;
+  text-align: right;
+}
+
+.service-column-right {
+  align-items: center;
+  text-align: left;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  color: #4a4033;
+  font-size: 1.2em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.service-icon {
+  width: 30px;
+  height: 30px;
+  margin: 0 10px;
+}
+
+.service-column-left .service-icon {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.service-column-right .service-icon {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+.service-name {
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  transition: color 0.3s ease;
+  size: 1.2em;
+
+  &:hover {
+    color: #8b6f47; /* Lighter brown for hover effect */
+  }
+}
+
+.dog-image {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.dog-photo {
+  max-width: 350px;
+  height: auto;
+  border-radius: 0px;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .what-we-offer {
+    padding: 20px;
+  }
+
+  .header {
+    font-size: 2em;
+  }
+
+  .slogan {
+    font-size: 0.9em;
+  }
+
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .service-column-left,
+  .service-column-right {
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .service-column-left .service-icon,
+  .service-column-right .service-icon {
+    margin: 0 10px;
+  }
+
+  .dog-image {
+    position: static;
+    transform: none;
+    margin: 20px 0;
+  }
+
+  .dog-photo {
+    max-width: 200px;
+  }
+}

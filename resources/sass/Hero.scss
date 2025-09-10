@@ -1,0 +1,143 @@
+.hero {
+    background-color: #f5f1e8;
+    border: none;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: visible;
+    z-index: 1;
+  
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background-color: #fff;
+      z-index: 0;
+    }
+  
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      max-width: 1200px;
+      padding: 0 40px;
+      position: relative;
+      z-index: 2;
+      overflow: visible;
+    }
+  
+    .text-section {
+      text-align: left;
+      z-index: 1;
+  
+      .adopt-text {
+        font-size: 10rem;
+        font-weight: 900;
+        color: #000;
+        margin: 0;
+        line-height: 0.8;
+        font-family: 'Montserrat', sans-serif;
+        letter-spacing: -4px;
+      }
+  
+      .dont-shop-text {
+        font-size: 5rem;
+        font-weight: 400;
+        color: #666;
+        margin: 0;
+        margin-top: 5px;
+        position: relative;
+        font-family: 'Montserrat', sans-serif;
+        letter-spacing: -1px;
+      }
+    }
+  
+    .cat-container {
+      position: absolute;
+      bottom: 0;
+      left: 40px;
+      z-index: 3;
+  
+      .cat-image {
+        width: 120px;
+        height: auto;
+        transform: translateY(210%);
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+      }
+    }    
+  
+    .dog-container {
+      position: absolute;
+      right: -160px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      overflow: visible;
+  
+      .dog-image1 {
+        width: auto;
+        height: auto;
+        max-height: 100vh;
+        object-fit: contain;
+        object-position: center;
+        filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.1));
+      }
+    }
+  
+  }
+  
+  // Responsive design
+  @media (max-width: 768px) {
+    .hero {
+      height: 100vh;
+      
+      .hero-content {
+        flex-direction: column;
+        text-align: left;
+        padding: 40px 20px;
+      }
+  
+      .text-section {
+        margin-bottom: 40px;
+        padding-left: 0;
+        padding-top: 0;
+  
+        .adopt-text {
+          font-size: 3.5rem;
+        }
+  
+        .dont-shop-text {
+          font-size: 2rem;
+        }
+      }
+  
+      .cat-container {
+        bottom: 0;
+        left: 20px;
+  
+        .cat-image {
+          width: 100px;
+          transform: translateY(210%);
+        }
+      }
+  
+      .dog-container {
+        right: -120px;
+        top: 50%;
+        transform: translateY(-50%) rotate(20deg);
+  
+        .dog-image1 {
+          width: 150px;
+          max-height: 80vh;
+          object-fit: contain;
+        }
+      }
+  
+    }
+  }

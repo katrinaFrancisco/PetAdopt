@@ -1,0 +1,184 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  position: relative;
+
+  // LEFT CATS
+  .cat-side {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    img {
+      position: absolute;
+      max-width: 210px;
+    }
+
+    .cat-left {
+      &:nth-child(1) { top: 20px; left: 0; }       // top cat
+      &:nth-child(2) { top: 160px; left: 0; }      // middle cat
+      &:nth-child(3) { bottom: 40px; left: 0; }    // bottom cat
+    }
+  }
+
+  // RIGHT DOGS
+  .dog-side {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+
+    img {
+      position: absolute;
+      max-width: 250px;
+    }
+
+    .dog-right {
+      &:nth-child(1) { top: 10px; right: 0; }       // top dog
+      &:nth-child(2) { top: 150px; right: 0; }      // middle dog
+      &:nth-child(3) { bottom: 40px; right: 0; }    // bottom dog
+    }
+  }
+
+  // MAIN WRAPPER
+  .main-box {
+    display: flex;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  // LEFT BEIGE PANEL (DOG)
+  .welcome-section {
+    width: 400px;
+    height: 450px;
+    background-color: #d9cbbd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-right: none;
+    padding: 0; // remove padding so image can fill fully
+
+    .center-dog {
+      width: 100%;
+      height: 100%;
+      object-fit: contain; // keep proportions
+    }
+
+    // if you want to show text, remove display: none
+    h1,
+    p {
+      display: none;
+    }
+  }
+
+  // RIGHT WHITE PANEL (LOGIN FORM)
+  .login-form {
+    width: 400px;
+    height: 450px;
+    background-color: #fff;
+    padding: 2rem;
+    border: 1px solid #ccc;
+    border-left: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #111;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      label {
+        font-size: 0.85rem;
+        margin-bottom: 0.2rem;
+        color: #333;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 0.9rem;
+
+        &:focus {
+          outline: none;
+          border-color: #7a5d44;
+        }
+      }
+
+      .password-field {
+        .password-wrapper {
+          position: relative;
+
+          input {
+            width: 100%;
+          }
+
+          .toggle-password {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            color: #555;
+
+            &:hover {
+              color: #111;
+            }
+          }
+        }
+      }
+
+      .login-btn {
+        background-color: #7a5d44;
+        color: #fff;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+          background-color: #5c4632;
+        }
+      }
+
+      p {
+        font-size: 0.85rem;
+        text-align: center;
+        margin-top: 0.5rem;
+
+        a {
+          color: #7a5d44;
+          text-decoration: none;
+          font-weight: 500;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
